@@ -19,7 +19,7 @@ h1,h2,h3,.dsp{font-family:'Syne',sans-serif;letter-spacing:-.02em}
 .wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}
 .hero{position:relative;background:var(--hero);color:var(--hero-ink);overflow:hidden;transition:background .6s}
 .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 85% 20%,rgba(255,255,255,.28),transparent 60%),radial-gradient(50% 50% at 10% 100%,rgba(0,0,0,.25),transparent 70%);pointer-events:none}
-.scene{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.25))}
+.scene{width:100%;height:auto;display:block}.frame{border-radius:32px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.25)}
 .glass{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .btn{display:inline-flex;align-items:center;gap:.5rem;min-height:48px;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;transition:transform .15s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px)}
@@ -47,7 +47,7 @@ h1,h2,h3,.dsp{font-family:'Syne',sans-serif;letter-spacing:-.02em}
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(15,17,23,.86);backdrop-filter:blur(10px)}
 @media(min-width:768px){.mbar{display:none}}
 @media(max-width:767px){body{padding-bottom:84px}}
-.sw{width:34px;height:34px;border-radius:999px;border:2px solid rgba(255,255,255,.8);cursor:pointer}.sw:hover{transform:scale(1.1)}@media(max-width:480px){.sw{width:30px;height:30px}}
+.sw{flex:none;width:34px;height:34px;border-radius:999px;border:2px solid rgba(255,255,255,.8);cursor:pointer}.sw:hover{transform:scale(1.1)}@media(max-width:480px){.sw{width:30px;height:30px}}
 </style>
 </head>
 <body class="">
@@ -72,7 +72,7 @@ h1,h2,h3,.dsp{font-family:'Syne',sans-serif;letter-spacing:-.02em}
   <div id="top" class="wrap relative z-10 grid lg:grid-cols-2 items-center gap-10" style="padding-block:clamp(28px,5vw,72px) clamp(40px,6vw,96px)">
     <div>
       <p class="inline-flex items-center gap-2 glass rounded-full px-4 py-2 font-semibold" style="font-size:14px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Terre Haute, Indiana</p>
-      <h1 class="font-extrabold" style="font-size:clamp(40px,6vw,72px);line-height:1.02;margin:22px 0 0">Collision repair that looks like it never happened.</h1>
+      <h1 class="font-extrabold" style="font-size:clamp(34px,4.2vw,52px);line-height:1.04;margin:22px 0 0">Collision repair that looks like it never happened.</h1>
       <p style="font-size:clamp(17px,1.6vw,20px);margin-top:20px;max-width:34em;opacity:.92">Paint, body and frame repair in Terre Haute. Send photos of the damage from your phone and get your estimate started today.</p>
       <div class="flex flex-wrap gap-3" style="margin-top:30px">
         <a href="#book" class="btn btn-main">Start a photo estimate <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -84,16 +84,16 @@ h1,h2,h3,.dsp{font-family:'Syne',sans-serif;letter-spacing:-.02em}
         <span class="opacity-85" style="font-size:15px">from 216 Google reviews</span>
       </div>
     </div>
-    <div class="relative"><svg class="scene" viewBox="0 0 600 460" role="img" aria-label="A freshly painted car in a paint booth">
+    <div class="relative"><div class="frame"><svg class="scene" viewBox="0 0 600 460" role="img" aria-label="A freshly painted car in a paint booth">
 <defs>
  <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--p1)"/><stop offset="1" stop-color="var(--p2)"/></linearGradient>
  <radialGradient id="spot" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
  <linearGradient id="booth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1f2b"/><stop offset="1" stop-color="#0e0f16"/></linearGradient>
 </defs>
-<rect x="20" y="30" width="560" height="400" rx="26" fill="url(#booth)"/>
+<rect width="600" height="460" fill="url(#booth)"/>
 <rect x="60" y="54" width="480" height="14" rx="7" fill="#f6f4ff"/><rect x="60" y="54" width="480" height="14" rx="7" fill="#fff" opacity=".6"/>
 <path d="M60 68 L540 68 L600 400 L0 400Z" fill="url(#spot)"/>
-<path d="M20 340 L580 340 L580 430 L20 430Z" fill="#14151e"/>
+<path d="M0 340 L600 340 L600 460 L0 460Z" fill="#14151e"/>
 <path d="M60 380 h480" stroke="#2a2c3a" stroke-width="2"/><path d="M90 410 h420" stroke="#2a2c3a" stroke-width="2"/>
 <g transform="translate(64 200) scale(1.18)">
   <ellipse cx="200" cy="134" rx="190" ry="9" fill="#000" opacity=".25"/>
@@ -109,8 +109,8 @@ h1,h2,h3,.dsp{font-family:'Syne',sans-serif;letter-spacing:-.02em}
   <circle cx="100" cy="128" r="27" fill="#14161b"/><circle cx="100" cy="128" r="15" fill="#9aa3b2"/><circle cx="100" cy="128" r="5" fill="#2a2f3a"/>
   <circle cx="306" cy="128" r="27" fill="#14161b"/><circle cx="306" cy="128" r="15" fill="#9aa3b2"/><circle cx="306" cy="128" r="5" fill="#2a2f3a"/>
 </g>
-</svg><div class="glass rounded-2xl absolute" style="left:50%;transform:translateX(-50%);bottom:-6px;padding:10px 12px;display:flex;gap:8px;align-items:center;color:#fff">
-   <span style="font-size:13px;font-weight:700;margin-right:4px">Pick a color</span>
+</svg></div><div class="glass rounded-2xl absolute" style="left:50%;transform:translateX(-50%);bottom:16px;padding:10px 12px;white-space:nowrap;display:flex;gap:8px;align-items:center;color:#fff">
+   <span style="font-size:13px;font-weight:700;margin-right:4px;white-space:nowrap">Pick a color</span>
    <button type="button" class="sw" data-a="#ff3d7f" data-b="#9b1050" aria-label="Candy pink" style="background:linear-gradient(#ff3d7f,#9b1050)"></button>
    <button type="button" class="sw" data-a="#3dd6ff" data-b="#0a5ea8" aria-label="Electric blue" style="background:linear-gradient(#3dd6ff,#0a5ea8)"></button>
    <button type="button" class="sw" data-a="#ffb02e" data-b="#c2410c" aria-label="Sunset orange" style="background:linear-gradient(#ffb02e,#c2410c)"></button>
@@ -125,7 +125,7 @@ h1,h2,h3,.dsp{font-family:'Syne',sans-serif;letter-spacing:-.02em}
     <h2 class="font-extrabold" style="font-size:clamp(32px,4vw,52px);line-height:1.05;max-width:14em;margin:0">Paint, body and frame, done properly</h2>
     <p style="max-width:30em;color:var(--muted);margin:0">From a scraped bumper to structural repair, finished to match.</p>
   </div>
-  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" style="margin-top:44px"><div class="card feature lg:col-span-2"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Photo estimates</h3><p style="margin:0;color:var(--muted)">Snap a few pictures of the damage and send them here. The shop reviews them and calls you back.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h4v4H3zM7 5h3l2 2v14H6V9l1-2"/><path d="M15 4l2-1M15 7h3M15 10l2 1"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Paint and refinish</h3><p style="margin:0;color:var(--muted)">Matched color and a clean, baked-on finish from modern paint booths.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4H3z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Collision repair</h3><p style="margin:0;color:var(--muted)">All the damage found and repaired, not just what you can see.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Frame straightening</h3><p style="margin:0;color:var(--muted)">Computerized measuring for accurate structural repair.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Insurance claims</h3><p style="margin:0;color:var(--muted)">Estimates and supplements sent to your insurer for you.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h4v4H3zM7 5h3l2 2v14H6V9l1-2"/><path d="M15 4l2-1M15 7h3M15 10l2 1"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Custom paint</h3><p style="margin:0;color:var(--muted)">Custom colors and finishes for cars that stand out.</p></div></div>
+  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" style="margin-top:44px"><div class="card feature sm:col-span-2 lg:row-span-2" style="display:flex;flex-direction:column;justify-content:space-between;min-height:300px;padding:36px"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div><div><h3 class="font-bold" style="font-size:clamp(26px,3vw,36px);line-height:1.15;margin:18px 0 8px">Photo estimates</h3><p style="margin:0;color:var(--muted);font-size:18px;max-width:28em">Snap a few pictures of the damage and send them here. The shop reviews them and calls you back.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h4v4H3zM7 5h3l2 2v14H6V9l1-2"/><path d="M15 4l2-1M15 7h3M15 10l2 1"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">Paint and refinish</h3><p style="margin:0;color:var(--muted);">Matched color and a clean, baked-on finish from modern paint booths.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4H3z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">Collision repair</h3><p style="margin:0;color:var(--muted);">All the damage found and repaired, not just what you can see.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">Frame straightening</h3><p style="margin:0;color:var(--muted);">Computerized measuring for accurate structural repair.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">Insurance claims</h3><p style="margin:0;color:var(--muted);">Estimates and supplements sent to your insurer for you.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h4v4H3zM7 5h3l2 2v14H6V9l1-2"/><path d="M15 4l2-1M15 7h3M15 10l2 1"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">Custom paint</h3><p style="margin:0;color:var(--muted);">Custom colors and finishes for cars that stand out.</p></div></div></div>
 </section>
 
 <section class="band-color">

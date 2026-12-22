@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--page:#ffffff;--ink:#0d1b2a;--muted:#4a5a6d;--card:#ffffff;--line:#e3e8ef;--shadow:rgba(11,79,138,.35);--tile:#e6f3ff;--tile-ink:#0b63c4;--dom:#0b63c4;--acc:#ff6a3d;--btn:#ff6a3d;--btn-ink:#fff;--btn-shadow:rgba(255,106,61,.8);--hero-ink:#fff;--deep:#0b2540;--bandc:#0b63c4;--bandc-ink:#fff;--feat:linear-gradient(135deg,#0b63c4,#22b8f0);--grad:linear-gradient(110deg,#0b63c4,#22b8f0 55%,#ff6a3d);--hero:linear-gradient(160deg,#0a4d8c 0%,#1d8fe0 45%,#7fd6ff 100%);--orb:#e9f8ff;--hill:#2f7d5b;--tree:#2a6f50;--win1:#bfe9ff;--win2:#7fd0ff}
+:root{--page:#ffffff;--ink:#0d1b2a;--muted:#4a5a6d;--card:#ffffff;--line:#e3e8ef;--shadow:rgba(11,79,138,.35);--tile:#e6f3ff;--tile-ink:#0b63c4;--dom:#0b63c4;--acc:#ff6a3d;--btn:#ff6a3d;--btn-ink:#fff;--btn-shadow:rgba(255,106,61,.8);--hero-ink:#fff;--deep:#0b2540;--bandc:#0b63c4;--bandc-ink:#fff;--feat:linear-gradient(135deg,#0b63c4,#22b8f0);--grad:linear-gradient(110deg,#0b63c4,#22b8f0 55%,#ff6a3d);--hero:linear-gradient(160deg,#0a4d8c 0%,#1d8fe0 45%,#7fd6ff 100%);--orb:#e9f8ff;--hill:#2f7d5b;--tree:#2a6f50;--win1:#bfe9ff;--win2:#7fd0ff;--sky1:#7cc8f5;--sky2:#e6f6ff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
@@ -19,7 +19,7 @@ h1,h2,h3,.dsp{font-family:'Sora',sans-serif;letter-spacing:-.02em}
 .wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}
 .hero{position:relative;background:var(--hero);color:var(--hero-ink);overflow:hidden;transition:background .6s}
 .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 85% 20%,rgba(255,255,255,.28),transparent 60%),radial-gradient(50% 50% at 10% 100%,rgba(0,0,0,.25),transparent 70%);pointer-events:none}
-.scene{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.25))}
+.scene{width:100%;height:auto;display:block}.frame{border-radius:32px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.25)}
 .glass{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .btn{display:inline-flex;align-items:center;gap:.5rem;min-height:48px;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;transition:transform .15s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px)}
@@ -47,7 +47,7 @@ h1,h2,h3,.dsp{font-family:'Sora',sans-serif;letter-spacing:-.02em}
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(15,17,23,.86);backdrop-filter:blur(10px)}
 @media(min-width:768px){.mbar{display:none}}
 @media(max-width:767px){body{padding-bottom:84px}}
-body.heat{--hero:linear-gradient(160deg,#c2410c 0%,#ff7a3d 45%,#ffc46b 100%);--orb:#fff1c1;--win1:#ffe3a3;--win2:#ffb347}
+body.heat{--hero:linear-gradient(160deg,#c2410c 0%,#ff7a3d 45%,#ffc46b 100%);--orb:#fff1c1;--win1:#ffe3a3;--win2:#ffb347;--sky1:#ff9a5a;--sky2:#ffe6c4}
 </style>
 </head>
 <body class="cool">
@@ -72,7 +72,7 @@ body.heat{--hero:linear-gradient(160deg,#c2410c 0%,#ff7a3d 45%,#ffc46b 100%);--o
   <div id="top" class="wrap relative z-10 grid lg:grid-cols-2 items-center gap-10" style="padding-block:clamp(28px,5vw,72px) clamp(40px,6vw,96px)">
     <div>
       <p class="inline-flex items-center gap-2 glass rounded-full px-4 py-2 font-semibold" style="font-size:14px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Kokomo, Indiana</p>
-      <h1 class="font-extrabold" style="font-size:clamp(40px,6vw,72px);line-height:1.02;margin:22px 0 0">Warm winters. Cool summers. One call.</h1>
+      <h1 class="font-extrabold" style="font-size:clamp(38px,5vw,62px);line-height:1.04;margin:22px 0 0">Warm winters. Cool summers. One call.</h1>
       <p style="font-size:clamp(17px,1.6vw,20px);margin-top:20px;max-width:34em;opacity:.92">Furnace and AC repair, new systems and seasonal tune-ups for Kokomo homes, with a service visit you can book online in under a minute.</p>
       <div class="flex flex-wrap gap-3" style="margin-top:30px">
         <a href="#book" class="btn btn-main">Book a service visit <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -84,14 +84,15 @@ body.heat{--hero:linear-gradient(160deg,#c2410c 0%,#ff7a3d 45%,#ffc46b 100%);--o
         <span class="opacity-85" style="font-size:15px">from 132 Google reviews</span>
       </div>
     </div>
-    <div class="relative"><svg class="scene" viewBox="0 0 600 460" role="img" aria-label="A house kept comfortable, with an outdoor AC unit beside it">
+    <div class="relative"><div class="frame"><svg class="scene" viewBox="0 0 600 460" role="img" aria-label="A house kept comfortable, with an outdoor AC unit beside it">
 <defs>
  <linearGradient id="wall" x1="0" x2="1"><stop offset="0" stop-color="#fdfcf8"/><stop offset="1" stop-color="#e7e4dc"/></linearGradient>
  <linearGradient id="roof" x1="0" x2="1"><stop offset="0" stop-color="#2f3b52"/><stop offset="1" stop-color="#1f283a"/></linearGradient>
  <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--win1)"/><stop offset="1" stop-color="var(--win2)"/></linearGradient>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
  <linearGradient id="unit" x1="0" x2="1"><stop offset="0" stop-color="#d9dee6"/><stop offset="1" stop-color="#aeb6c3"/></linearGradient>
 </defs>
-<circle class="orb" cx="470" cy="110" r="62" fill="var(--orb)" opacity=".9"/>
+<rect width="600" height="460" fill="url(#sky)"/><circle class="orb" cx="470" cy="100" r="54" fill="var(--orb)" opacity=".95"/>
 <ellipse cx="300" cy="420" rx="300" ry="46" fill="#000" opacity=".12"/>
 <path d="M0 400 C120 380 220 392 300 396 C420 402 500 384 600 392 L600 460 L0 460 Z" fill="var(--hill)"/>
 <rect x="150" y="210" width="300" height="190" fill="url(#wall)"/>
@@ -110,11 +111,11 @@ body.heat{--hero:linear-gradient(160deg,#c2410c 0%,#ff7a3d 45%,#ffc46b 100%);--o
  <g class="spin" style="transform-origin:526px 372px"><path d="M526 350 C536 360 536 366 526 372 C516 366 516 360 526 350Z M548 372 C538 382 532 382 526 372 C532 362 538 362 548 372Z M526 394 C516 384 516 378 526 372 C536 378 536 384 526 394Z M504 372 C514 362 520 362 526 372 C520 382 514 382 504 372Z" fill="#cfd6e0"/></g>
  <circle cx="526" cy="372" r="5" fill="#2b3240"/>
 </g>
-<path d="M60 400 C60 340 80 300 100 300 C120 300 140 340 140 400 Z" fill="var(--tree)"/><rect x="96" y="380" width="8" height="24" fill="#5b4636"/>
-</svg><div class="glass float rounded-3xl absolute" style="left:2%;top:4%;width:min(210px,44%);padding:16px;color:#fff">
-   <p class="font-bold" style="margin:0;font-size:14px;opacity:.9">Try the thermostat</p>
+
+</svg></div><div class="glass float rounded-3xl absolute" style="left:16px;bottom:16px;width:min(200px,46%);padding:16px;color:#0d1b2a;background:rgba(255,255,255,.72)">
+   <p class="font-bold" style="margin:0;font-size:14px">Try the thermostat</p>
    <p class="dsp font-extrabold" id="temp" style="font-size:52px;line-height:1;margin:8px 0">72°</p>
-   <div class="flex gap-2"><button type="button" id="m-heat" class="btn" style="min-height:44px;padding:.4rem .9rem;background:rgba(255,255,255,.2);color:#fff;font-size:14px">Heat</button><button type="button" id="m-cool" class="btn" style="min-height:44px;padding:.4rem .9rem;background:#fff;color:#0b4f8a;font-size:14px">Cool</button></div></div></div>
+   <div class="flex gap-2"><button type="button" id="m-heat" class="btn" style="min-height:44px;padding:.4rem .9rem;background:rgba(13,27,42,.08);color:#0d1b2a;font-size:14px">Heat</button><button type="button" id="m-cool" class="btn" style="min-height:44px;padding:.4rem .9rem;background:#0b63c4;color:#fff;font-size:14px">Cool</button></div></div></div>
   </div>
 </header>
 
@@ -124,7 +125,7 @@ body.heat{--hero:linear-gradient(160deg,#c2410c 0%,#ff7a3d 45%,#ffc46b 100%);--o
     <h2 class="font-extrabold" style="font-size:clamp(32px,4vw,52px);line-height:1.05;max-width:14em;margin:0">Comfort for every season</h2>
     <p style="max-width:30em;color:var(--muted);margin:0">Repairs, installs and upkeep for furnaces, heat pumps and central air, all from one local team.</p>
   </div>
-  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" style="margin-top:44px"><div class="card feature lg:col-span-2"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Comfort maintenance plan</h3><p style="margin:0;color:var(--muted)">Two tune-ups a year and priority scheduling, with sign-up and reminders handled right here on the site.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-3-2-5-3-7-1 2-2 3-3 3 0-3-1-6-4-9 0 4-4 6-4 13 0 4 3 7 7 7z"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Furnace repair</h3><p style="margin:0;color:var(--muted)">Fast diagnosis when the heat stops on a cold Indiana night.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">AC repair</h3><p style="margin:0;color:var(--muted)">Cold air back before the summer heat settles into the house.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-8 4-8s2 5-2 8M14 12c4 0 8 1 8 4s-5 2-8-2M12 14c0 4-1 8-4 8s-2-5 2-8M10 12c-4 0-8-1-8-4s5-2 8 2"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">New system installs</h3><p style="margin:0;color:var(--muted)">The right size and efficiency for your home and your budget.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Seasonal tune-ups</h3><p style="margin:0;color:var(--muted)">Spring and fall checkups that catch small problems early.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Light commercial</h3><p style="margin:0;color:var(--muted)">Service for shops and offices that can&#x27;t afford downtime.</p></div></div>
+  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" style="margin-top:44px"><div class="card feature sm:col-span-2 lg:row-span-2" style="display:flex;flex-direction:column;justify-content:space-between;min-height:300px;padding:36px"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h3 class="font-bold" style="font-size:clamp(26px,3vw,36px);line-height:1.15;margin:18px 0 8px">Comfort maintenance plan</h3><p style="margin:0;color:var(--muted);font-size:18px;max-width:28em">Two tune-ups a year and priority scheduling, with sign-up and reminders handled right here on the site.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-3-2-5-3-7-1 2-2 3-3 3 0-3-1-6-4-9 0 4-4 6-4 13 0 4 3 7 7 7z"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">Furnace repair</h3><p style="margin:0;color:var(--muted);">Fast diagnosis when the heat stops on a cold Indiana night.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">AC repair</h3><p style="margin:0;color:var(--muted);">Cold air back before the summer heat settles into the house.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-8 4-8s2 5-2 8M14 12c4 0 8 1 8 4s-5 2-8-2M12 14c0 4-1 8-4 8s-2-5 2-8M10 12c-4 0-8-1-8-4s5-2 8 2"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">New system installs</h3><p style="margin:0;color:var(--muted);">The right size and efficiency for your home and your budget.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">Seasonal tune-ups</h3><p style="margin:0;color:var(--muted);">Spring and fall checkups that catch small problems early.</p></div></div><div class="card" style=""><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div><div><h3 class="font-bold" style="font-size:22px;line-height:1.15;margin:18px 0 8px">Light commercial</h3><p style="margin:0;color:var(--muted);">Service for shops and offices that can&#x27;t afford downtime.</p></div></div></div>
 </section>
 
 <section class="band-color">
@@ -215,8 +216,8 @@ body.heat{--hero:linear-gradient(160deg,#c2410c 0%,#ff7a3d 45%,#ffc46b 100%);--o
   f.addEventListener('submit', ev => { ev.preventDefault(); document.getElementById('bf-fields').hidden = true; document.getElementById('bf-done').hidden = false; });
   const t=document.getElementById('temp'),h=document.getElementById('m-heat'),c=document.getElementById('m-cool');
   const set=m=>{document.body.classList.toggle('heat',m==='heat');t.textContent=m==='heat'?'70°':'72°';
-  h.style.background=m==='heat'?'#fff':'rgba(255,255,255,.2)';h.style.color=m==='heat'?'#c2410c':'#fff';
-  c.style.background=m==='cool'?'#fff':'rgba(255,255,255,.2)';c.style.color=m==='cool'?'#0b4f8a':'#fff';};
+  h.style.background=m==='heat'?'#e4572e':'rgba(13,27,42,.08)';h.style.color=m==='heat'?'#fff':'#0d1b2a';
+  c.style.background=m==='cool'?'#0b63c4':'rgba(13,27,42,.08)';c.style.color=m==='cool'?'#fff':'#0d1b2a';};
   h.onclick=()=>set('heat');c.onclick=()=>set('cool');
 }
 </script>
