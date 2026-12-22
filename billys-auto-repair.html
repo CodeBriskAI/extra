@@ -4,174 +4,208 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Billy&#x27;s Auto Repair | Website design concept by Codebrisk</title>
-<meta name="description" content="A website design concept prepared by Codebrisk for Billy&#x27;s Auto Repair. Not the official website of the business.">
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Billy&#x27;s Auto Repair concept</title>
+<meta name="description" content="A website design concept by Codebrisk for Billy&#x27;s Auto Repair. Not the official website of the business.">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  body { font-family: Barlow, ui-sans-serif, system-ui, sans-serif; }
-  .hero-bg { background: linear-gradient(135deg,#111827 0%,#1f2937 50%,#b91c1c 150%); }
-  .pattern { background-image: radial-gradient(rgba(255,255,255,.08) 1px, transparent 1px); background-size: 22px 22px; }
+:root{--page:#fffaf5;--ink:#1b1310;--muted:#5d4f47;--card:#ffffff;--line:#f0e2d6;--shadow:rgba(200,50,30,.35);--tile:#ffe9dc;--tile-ink:#d8351f;--dom:#d8351f;--acc:#ffb020;--btn:#ffcf4a;--btn-ink:#1b1310;--btn-shadow:rgba(255,190,40,.8);--hero-ink:#fff;--deep:#1a1a1f;--bandc:#d8351f;--bandc-ink:#fff;--feat:linear-gradient(135deg,#d8351f,#ff8a1f);--grad:linear-gradient(110deg,#d8351f,#ff8a1f 60%,#ffc93c);--hero:linear-gradient(180deg,#5a1a1a 0%,#c7381f 38%,#ff8a2a 70%,#ffc35c 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 'Barlow',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.dsp{font-family:'Barlow Condensed',sans-serif;letter-spacing:-.02em}
+.ic{width:24px;height:24px}.st{width:20px;height:20px;display:inline-block}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}
+.hero{position:relative;background:var(--hero);color:var(--hero-ink);overflow:hidden;transition:background .6s}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 85% 20%,rgba(255,255,255,.28),transparent 60%),radial-gradient(50% 50% at 10% 100%,rgba(0,0,0,.25),transparent 70%);pointer-events:none}
+.scene{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.25))}
+.glass{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;min-height:48px;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--btn);color:var(--btn-ink);box-shadow:0 12px 30px -10px var(--btn-shadow)}
+.btn-ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:inherit}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -24px var(--shadow)}
+.tile{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--tile);color:var(--tile-ink)}
+.feature{background:var(--feat);color:#fff;border:0}
+.feature .tile{background:rgba(255,255,255,.2);color:#fff}
+.feature p{color:rgba(255,255,255,.85)!important}
+.band-deep{background:var(--deep);color:#fff}
+.band-color{background:var(--bandc);color:var(--bandc-ink)}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;border-radius:999px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;transition:all .15s}
+.chip input:checked+span{background:var(--dom);border-color:var(--dom);color:#fff}
+.chip input:focus-visible+span,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.field{width:100%;min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);padding:.7rem 1rem;font-size:16px;color:var(--ink)}
+.step{position:relative;padding-top:20px}
+.step:before{content:"";position:absolute;top:0;left:0;height:4px;width:100%;border-radius:4px;background:var(--grad)}
+.spin{animation:spin 2.4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-8px)}}
+.float{animation:float 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.spin,.float{animation:none}.btn,.card{transition:none}html{scroll-behavior:auto}}
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(15,17,23,.86);backdrop-filter:blur(10px)}
+@media(min-width:768px){.mbar{display:none}}
+@media(max-width:767px){body{padding-bottom:84px}}
+
 </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
-
-<div class="bg-amber-100 text-amber-900 text-sm">
-  <div class="mx-auto max-w-6xl px-4 py-2 text-center">
-    Design concept prepared by <a class="font-semibold underline" href="https://codebrisk.com">Codebrisk</a> for Billy&#x27;s Auto Repair. This is not the official website of Billy&#x27;s Auto Repair. Text is sample content to be replaced with the business's own.
-    <a href="#codebrisk" class="font-semibold underline">Like it? Contact us</a>
-  </div>
+<body class="">
+<div style="background:#111318;color:#e9ebf0;font-size:13px">
+  <div class="wrap" style="padding-block:8px;text-align:center">Design concept by <a href="https://codebrisk.com" style="color:#fff;font-weight:700;text-decoration:underline">Codebrisk</a> for Billy&#x27;s Auto Repair, not the business's official website. Text is sample content. <a href="#codebrisk" style="color:#fff;font-weight:700;text-decoration:underline">Like it?</a></div>
 </div>
 
-<header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200">
-  <div class="mx-auto max-w-6xl px-4 h-16 flex items-center justify-between">
-    <a href="#top" class="flex items-center gap-2">
-      <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-red-700 text-white"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
-      <span class="font-bold text-slate-900 leading-tight">Billy&#x27;s Auto Repair<span class="block text-xs font-medium text-slate-500">Wichita Falls, TX</span></span>
+<header class="hero">
+  <nav class="wrap relative z-20 flex items-center justify-between gap-4" style="padding-block:18px">
+    <a href="#top" class="flex items-center gap-3">
+      <span class="grid place-items-center rounded-2xl glass" style="width:46px;height:46px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+      <span class="dsp font-extrabold leading-tight" style="font-size:18px">Billy&#x27;s Auto Repair<span class="block font-medium opacity-80" style="font-size:13px;font-family:inherit;letter-spacing:0">Wichita Falls, TX</span></span>
     </a>
-    <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
-      <a href="#services" class="hover:text-slate-900">Services</a>
-      <a href="#why" class="hover:text-slate-900">Why us</a>
-      <a href="#book" class="hover:text-slate-900">Appointments</a>
-      <a href="#visit" class="hover:text-slate-900">Visit</a>
-    </nav>
-    <a href="tel:+19407331559" class="inline-flex items-center gap-2 rounded-full bg-red-700 px-4 py-2 text-sm font-semibold text-white hover:opacity-90"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="hidden sm:inline">(940) 733-1559</span><span class="sm:hidden">Call</span></a>
+    <div class="hidden md:flex items-center gap-1 glass rounded-full p-1.5 font-semibold" style="font-size:15px">
+      <a class="px-4 py-2 rounded-full hover:bg-white/20" href="#services">Services</a>
+      <a class="px-4 py-2 rounded-full hover:bg-white/20" href="#how">How it works</a>
+      <a class="px-4 py-2 rounded-full hover:bg-white/20" href="#book">Book now</a>
+      <a class="px-4 py-2 rounded-full hover:bg-white/20" href="#visit">Visit</a>
+    </div>
+    <a href="tel:+19407331559" class="btn btn-main" style="min-height:44px;padding:.6rem 1.1rem"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="hidden sm:inline">(940) 733-1559</span><span class="sm:hidden">Call</span></a>
+  </nav>
+  <div id="top" class="wrap relative z-10 grid lg:grid-cols-2 items-center gap-10" style="padding-block:clamp(28px,5vw,72px) clamp(40px,6vw,96px)">
+    <div>
+      <p class="inline-flex items-center gap-2 glass rounded-full px-4 py-2 font-semibold" style="font-size:14px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Wichita Falls, Texas</p>
+      <h1 class="font-extrabold" style="font-size:clamp(40px,6vw,72px);line-height:1.02;margin:22px 0 0">Back on the road, fixed right.</h1>
+      <p style="font-size:clamp(17px,1.6vw,20px);margin-top:20px;max-width:34em;opacity:.92">Diagnostics, brakes, AC and everyday repairs for Wichita Falls drivers, explained in plain English and bookable online any time.</p>
+      <div class="flex flex-wrap gap-3" style="margin-top:30px">
+        <a href="#book" class="btn btn-main">Request an appointment <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:+19407331559" class="btn btn-ghost"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (940) 733-1559</a>
+      </div>
+      <div class="inline-flex flex-wrap items-center gap-3 glass rounded-2xl px-4 py-3" style="margin-top:28px">
+        <span style="color:#ffd25a"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><span style="opacity:.3"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span></span>
+        <span class="font-bold">4.5</span>
+        <span class="opacity-85" style="font-size:15px">from 189 Google reviews</span>
+      </div>
+    </div>
+    <div class="relative"><svg class="scene" viewBox="0 0 600 460" role="img" aria-label="A pickup truck on a Texas highway at sunset">
+<defs><linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a30"/><stop offset="1" stop-color="#121216"/></linearGradient>
+<linearGradient id="truck" x1="0" x2="1"><stop offset="0" stop-color="#f2f2f2"/><stop offset="1" stop-color="#c9ccd3"/></linearGradient></defs>
+<circle cx="380" cy="230" r="120" fill="#ffd36b"/><circle cx="380" cy="230" r="120" fill="#fff" opacity=".18"/>
+<path d="M0 300 L60 250 L140 250 L180 280 L260 280 L300 240 L420 240 L470 290 L600 270 L600 330 L0 330Z" fill="#c2412d" opacity=".75"/>
+<path d="M0 318 L90 290 L200 296 L330 286 L440 300 L600 292 L600 340 L0 340Z" fill="#8f2a1f"/>
+<path d="M0 334 L600 334 L600 460 L0 460Z" fill="url(#road)"/>
+<path d="M240 334 L360 334 L520 460 L80 460Z" fill="#1d1d22"/>
+<path d="M298 340 L302 340 L306 360 L294 360Z M290 380 L310 380 L316 412 L284 412Z M278 432 L322 432 L330 460 L270 460Z" fill="#ffcf4a"/>
+<g transform="translate(110 250) scale(1.15)">
+ <ellipse cx="174" cy="128" rx="160" ry="8" fill="#000" opacity=".35"/>
+ <path d="M30 120 L30 90 L150 90 L150 66 C150 58 156 54 164 54 L222 54 C234 54 242 60 248 70 L264 92 L304 98 C316 100 322 106 322 116 L322 122 L30 122 Z" fill="url(#truck)"/>
+ <path d="M30 104 L322 104 L322 122 L30 122Z" fill="#000" opacity=".12"/>
+ <path d="M168 62 L222 62 C230 62 234 66 238 72 L252 90 L168 90 Z" fill="#20252f"/>
+ <path d="M176 68 L210 68" stroke="#fff" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"/>
+ <rect x="30" y="86" width="120" height="6" fill="#9aa0aa"/>
+ <rect x="308" y="102" width="14" height="7" rx="3" fill="#fff4bf"/>
+ <rect x="30" y="98" width="7" height="10" rx="2" fill="#ff3b30"/>
+ <circle cx="88" cy="122" r="22" fill="#121318"/><circle cx="88" cy="122" r="11" fill="#8b919c"/>
+ <circle cx="266" cy="122" r="22" fill="#121318"/><circle cx="266" cy="122" r="11" fill="#8b919c"/>
+</g>
+</svg></div>
   </div>
 </header>
 
-<main id="top">
-<section class="hero-bg relative overflow-hidden text-white">
-  <div class="pattern absolute inset-0"></div>
-  <div class="relative mx-auto max-w-6xl px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
-    <div>
-      <p class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-sm ring-1 ring-white/20"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Wichita Falls, Texas</p>
-      <h1 class="mt-5 text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">Honest auto repair in Wichita Falls.</h1>
-      <p class="mt-5 text-lg text-white/80 max-w-xl">From check-engine lights to brakes and AC, we fix it right and explain it plainly. Request an appointment online, any time.</p>
-      <div class="mt-8 flex flex-wrap gap-3">
-        <a href="#book" class="rounded-full bg-yellow-400 px-6 py-3 font-semibold text-slate-900 shadow-lg hover:opacity-90">Request an appointment</a>
-        <a href="tel:+19407331559" class="rounded-full bg-white/10 px-6 py-3 font-semibold ring-1 ring-white/30 hover:bg-white/20">Call (940) 733-1559</a>
-      </div>
-    </div>
-    <div class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/20 backdrop-blur">
-      <div class="flex items-center gap-1 text-yellow-300"><svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><span class="opacity-30"><svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span></div>
-      <p class="mt-3 text-5xl font-extrabold">4.5</p>
-      <p class="text-white/80">from 189 Google reviews</p>
-      <p class="mt-1 text-xs text-white/60">Google Maps, December 2026</p>
-      <div class="mt-6 grid grid-cols-2 gap-3 text-sm">
-        <div class="rounded-xl bg-white/10 p-3">Diagnostics</div><div class="rounded-xl bg-white/10 p-3">Brakes</div><div class="rounded-xl bg-white/10 p-3">AC service</div><div class="rounded-xl bg-white/10 p-3">Oil changes</div>
-      </div>
-    </div>
+<main>
+<section id="services" class="wrap" style="padding-block:clamp(56px,8vw,112px)">
+  <div class="flex flex-wrap items-end justify-between gap-6">
+    <h2 class="font-extrabold" style="font-size:clamp(32px,4vw,52px);line-height:1.05;max-width:14em;margin:0">Repairs for every make and model</h2>
+    <p style="max-width:30em;color:var(--muted);margin:0">Cars, trucks and SUVs, from a check-engine light to a full brake job.</p>
+  </div>
+  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" style="margin-top:44px"><div class="card feature lg:col-span-2"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Check-engine diagnostics</h3><p style="margin:0;color:var(--muted)">The cause found and explained before any work starts, so there are no surprises on the bill.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Brakes</h3><p style="margin:0;color:var(--muted)">Pads, rotors and fluid, with a straight answer on what you need.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Auto AC</h3><p style="margin:0;color:var(--muted)">Texas heat is no joke. Get your AC blowing cold again.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2s6 7 6 12a6 6 0 0 1-12 0c0-5 6-12 6-12z"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Oil and fluids</h3><p style="margin:0;color:var(--muted)">Quick oil changes and fluid checks between bigger jobs.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M6 10v4M10 10v4"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Batteries and electrical</h3><p style="margin:0;color:var(--muted)">Starting trouble, charging problems and wiring repairs.</p></div><div class="card"><div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 16V6h13v10M14 9h4l3 4v3h-7"/><circle cx="6" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div><h3 class="font-bold" style="font-size:22px;margin:18px 0 6px">Trucks and SUVs</h3><p style="margin:0;color:var(--muted)">Work trucks and family haulers get the same careful service.</p></div></div>
+</section>
+
+<section class="band-color">
+  <div class="wrap grid gap-8 sm:grid-cols-3" style="padding-block:clamp(44px,6vw,80px)">
+    <div><p class="dsp font-extrabold" style="font-size:clamp(48px,6vw,80px);line-height:1;margin:0">4.5</p><p style="margin:.5rem 0 0;opacity:.85">Average Google rating</p></div>
+    <div><p class="dsp font-extrabold" style="font-size:clamp(48px,6vw,80px);line-height:1;margin:0">189</p><p style="margin:.5rem 0 0;opacity:.85">Google reviews from local customers</p></div>
+    <div><p class="dsp font-extrabold" style="font-size:clamp(48px,6vw,80px);line-height:1;margin:0">24/7</p><p style="margin:.5rem 0 0;opacity:.85">Online appointment requests with this site</p></div>
   </div>
 </section>
 
-<section id="services" class="mx-auto max-w-6xl px-4 py-20">
-  <p class="text-sm font-semibold uppercase tracking-wider text-red-700">What we do</p>
-  <h2 class="mt-2 text-3xl md:text-4xl font-bold text-slate-900">Repairs for every make and model</h2>
-  <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 hover:shadow-md transition">
-        <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-red-50 text-red-700"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></svg></div>
-        <h3 class="mt-4 text-lg font-semibold text-slate-900">Engine diagnostics</h3>
-        <p class="mt-2 text-slate-600">Check-engine light on? We find the cause before we fix anything.</p>
-      </div>
-      <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 hover:shadow-md transition">
-        <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-red-50 text-red-700"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <h3 class="mt-4 text-lg font-semibold text-slate-900">Brakes</h3>
-        <p class="mt-2 text-slate-600">Pads, rotors and brake fluid, with a straight answer on what you need.</p>
-      </div>
-      <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 hover:shadow-md transition">
-        <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-red-50 text-red-700"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9"/></svg></div>
-        <h3 class="mt-4 text-lg font-semibold text-slate-900">Auto AC</h3>
-        <p class="mt-2 text-slate-600">Texas heat is no joke. We&#x27;ll get your AC blowing cold again.</p>
-      </div>
-      <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 hover:shadow-md transition">
-        <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-red-50 text-red-700"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2s6 7 6 12a6 6 0 0 1-12 0c0-5 6-12 6-12z"/></svg></div>
-        <h3 class="mt-4 text-lg font-semibold text-slate-900">Oil and fluids</h3>
-        <p class="mt-2 text-slate-600">Quick oil changes and fluid checks to keep you on the road.</p>
-      </div>
-      <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 hover:shadow-md transition">
-        <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-red-50 text-red-700"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M6 10v4M10 10v4"/></svg></div>
-        <h3 class="mt-4 text-lg font-semibold text-slate-900">Batteries and electrical</h3>
-        <p class="mt-2 text-slate-600">Starting trouble, charging problems and wiring repairs.</p>
-      </div>
-      <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 hover:shadow-md transition">
-        <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-red-50 text-red-700"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M5 17a2 2 0 1 1-4 0v-5l2-5h18l2 5v5a2 2 0 1 1-4 0M7 17a2 2 0 1 1-4 0"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
-        <h3 class="mt-4 text-lg font-semibold text-slate-900">Suspension and steering</h3>
-        <p class="mt-2 text-slate-600">Shocks, struts and alignment checks for a smooth ride.</p>
-      </div>
-  </div>
+<section id="how" class="wrap" style="padding-block:clamp(56px,8vw,112px)">
+  <h2 class="font-extrabold" style="font-size:clamp(32px,4vw,52px);line-height:1.05;margin:0;max-width:14em">From warning light to keys in hand</h2>
+  <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4" style="margin-top:40px"><div class="step"><span class="tile" style="margin-top:14px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><h3 class="font-bold" style="font-size:20px;margin:14px 0 6px">Tell us what&#x27;s wrong</h3><p style="margin:0;color:var(--muted)">Describe the noise, light or problem.</p></div><div class="step"><span class="tile" style="margin-top:14px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h3 class="font-bold" style="font-size:20px;margin:14px 0 6px">Pick a day</h3><p style="margin:0;color:var(--muted)">Choose a day that fits your week.</p></div><div class="step"><span class="tile" style="margin-top:14px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg></span><h3 class="font-bold" style="font-size:20px;margin:14px 0 6px">Approve the quote</h3><p style="margin:0;color:var(--muted)">Nothing starts until you say yes.</p></div><div class="step"><span class="tile" style="margin-top:14px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></svg></span><h3 class="font-bold" style="font-size:20px;margin:14px 0 6px">Drive away</h3><p style="margin:0;color:var(--muted)">Pick up your keys with the work explained.</p></div></div>
 </section>
 
 
 
-<section id="why" class="bg-white border-y border-slate-200">
-  <div class="mx-auto max-w-6xl px-4 py-20 grid md:grid-cols-2 gap-12 items-center">
-    <div>
-      <p class="text-sm font-semibold uppercase tracking-wider text-red-700">Why Wichita Falls chooses us</p>
-      <h2 class="mt-2 text-3xl md:text-4xl font-bold text-slate-900">189 Google reviews from local drivers</h2>
-      <ul class="mt-8 space-y-4 text-slate-700"><li class="flex gap-3"><span class="mt-1 text-yellow-400"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Rated 4.5 across 189 Google reviews</span></li><li class="flex gap-3"><span class="mt-1 text-yellow-400"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Plain-English explanations before any work</span></li><li class="flex gap-3"><span class="mt-1 text-yellow-400"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>We call before doing anything you didn&#x27;t approve</span></li><li class="flex gap-3"><span class="mt-1 text-yellow-400"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Fair prices for everyday repairs</span></li></ul>
+<section id="book" class="band-deep">
+  <div class="wrap grid lg:grid-cols-5 gap-10 items-start" style="padding-block:clamp(56px,8vw,112px)">
+    <div class="lg:col-span-2">
+      <h2 class="font-extrabold" style="font-size:clamp(32px,4vw,52px);line-height:1.05;margin:0">Book your repair</h2>
+      <p style="margin-top:16px;opacity:.82;max-width:28em">Tell us about your vehicle and what you&#x27;re noticing. The shop will call to confirm a time.</p>
+      <a href="tel:+19407331559" class="btn btn-ghost" style="margin-top:22px;color:#fff"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Prefer to call? (940) 733-1559</a>
     </div>
-    <div class="rounded-3xl bg-red-50 p-8">
-      <p class="text-6xl font-extrabold text-red-700">189</p>
-      <p class="mt-2 text-lg font-semibold text-slate-900">Google reviews and counting</p>
-      <p class="mt-2 text-slate-600">On the live site, real customer reviews from Google would show here, pulled in automatically.</p>
-      <a href="#book" class="mt-6 inline-flex rounded-full bg-red-700 px-5 py-2.5 font-semibold text-white hover:opacity-90">Request an appointment</a>
-    </div>
+    <form id="bf" class="lg:col-span-3" style="background:var(--page);color:var(--ink);border-radius:28px;padding:clamp(20px,3vw,36px);box-shadow:0 40px 80px -30px rgba(0,0,0,.5)">
+      <div id="bf-fields">
+        <p class="font-bold" style="margin:0 0 10px">What do you need?</p>
+        <div class="flex flex-wrap gap-2"><label class="chip"><input class="sr-only" type="radio" name="svc" id="svc-0" checked><span>Not sure yet</span></label><label class="chip"><input class="sr-only" type="radio" name="svc" id="svc-1"><span>Brakes</span></label><label class="chip"><input class="sr-only" type="radio" name="svc" id="svc-2"><span>AC</span></label><label class="chip"><input class="sr-only" type="radio" name="svc" id="svc-3"><span>Oil change</span></label><label class="chip"><input class="sr-only" type="radio" name="svc" id="svc-4"><span>Electrical</span></label><label class="chip"><input class="sr-only" type="radio" name="svc" id="svc-5"><span>Other</span></label></div>
+        <p class="font-bold" style="margin:22px 0 10px">Which day suits you?</p>
+        <div id="days" class="flex flex-wrap gap-2"></div>
+        <div class="grid sm:grid-cols-2 gap-4" style="margin-top:22px">
+          <label class="block"><span class="font-bold" style="font-size:15px">Your name</span><input id="bf-name" class="field" style="margin-top:6px" required autocomplete="name"></label>
+          <label class="block"><span class="font-bold" style="font-size:15px">Phone</span><input id="bf-phone" class="field" style="margin-top:6px" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label class="block" style="margin-top:16px"><span class="font-bold" style="font-size:15px">Vehicle</span><input id="bf-veh" class="field" style="margin-top:6px" placeholder="e.g. 2015 Ford F-150"></label>
+        <label class="block" style="margin-top:16px"><span class="font-bold" style="font-size:15px">Anything we should know?</span><textarea id="bf-note" class="field" style="margin-top:6px" rows="3"></textarea></label>
+        <button class="btn btn-main w-full justify-center" style="margin-top:22px;width:100%">Request appointment <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div id="bf-done" hidden style="text-align:center;padding:30px 10px">
+        <div class="tile" style="margin:0 auto;width:64px;height:64px;border-radius:20px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <p class="dsp font-extrabold" style="font-size:28px;margin:18px 0 6px">Request received</p>
+        <p style="color:var(--muted);margin:0">This is a design preview, so nothing was sent. On the live site, the request would go straight to Billy&#x27;s Auto Repair.</p>
+      </div>
+    </form>
   </div>
 </section>
 
-<section id="book" class="mx-auto max-w-6xl px-4 py-20 grid lg:grid-cols-5 gap-10">
-  <div class="lg:col-span-2">
-    <p class="text-sm font-semibold uppercase tracking-wider text-red-700">Appointments</p>
-    <h2 class="mt-2 text-3xl md:text-4xl font-bold text-slate-900">Book your repair</h2>
-    <p class="mt-4 text-slate-600">Tell us about your vehicle and what you&#x27;re noticing. We&#x27;ll call to confirm a time.</p>
-    <div class="mt-6 flex items-center gap-3 text-slate-700"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a class="font-semibold" href="tel:+19407331559">(940) 733-1559</a></div>
+<section id="visit" class="wrap grid lg:grid-cols-2 gap-8 items-stretch" style="padding-block:clamp(56px,8vw,112px)">
+  <div class="card" style="display:flex;flex-direction:column;gap:22px;justify-content:center">
+    <h2 class="font-extrabold" style="font-size:clamp(32px,4vw,48px);line-height:1.05;margin:0">Come see us</h2>
+    <div class="flex gap-4"><span class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><p class="font-bold" style="margin:0">Address</p><p style="margin:0;color:var(--muted)">5000 Old Jacksboro Hwy, Wichita Falls, TX</p></div></div>
+    <div class="flex gap-4"><span class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><p class="font-bold" style="margin:0">Phone</p><a href="tel:+19407331559" style="color:var(--muted)">(940) 733-1559</a></div></div>
+    <div class="flex gap-4"><span class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><p class="font-bold" style="margin:0">Hours</p><p style="margin:0;color:var(--muted)">The shop's current opening hours go here.</p></div></div>
   </div>
-  <form class="lg:col-span-3 rounded-3xl bg-white p-6 md:p-8 shadow-sm ring-1 ring-slate-200 space-y-4" onsubmit="event.preventDefault(); document.getElementById('demo-note').classList.remove('hidden');">
-    <div class="grid sm:grid-cols-2 gap-4">
-      <label class="block"><span class="text-sm font-medium text-slate-700">Your name</span>
-        <input type="text" required class="mt-1 w-full rounded-xl border-slate-300 border px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-red-500"></label>
-      <label class="block"><span class="text-sm font-medium text-slate-700">Phone</span>
-        <input type="tel" required class="mt-1 w-full rounded-xl border-slate-300 border px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-red-500"></label>
-    </div>
-          <label class="block"><span class="text-sm font-medium text-slate-700">Vehicle (year, make, model)</span>
-            <input type="text" placeholder="e.g. 2015 Ford F-150" class="mt-1 w-full rounded-xl border-slate-300 border px-3 py-2.5"></label>
-          <label class="block"><span class="text-sm font-medium text-slate-700">Service needed</span>
-            <select class="mt-1 w-full rounded-xl border-slate-300 border px-3 py-2.5 bg-white"><option>Not sure, need a diagnosis</option><option>Brakes</option><option>AC</option><option>Oil change</option><option>Electrical</option><option>Other</option></select></label>
-    <label class="block"><span class="text-sm font-medium text-slate-700">Anything we should know?</span>
-      <textarea rows="3" class="mt-1 w-full rounded-xl border-slate-300 border px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-red-500"></textarea></label>
-    <button class="w-full rounded-xl bg-red-700 px-6 py-3 font-semibold text-white hover:opacity-90">Request appointment</button>
-    <p id="demo-note" class="hidden rounded-xl bg-amber-50 p-3 text-sm text-amber-900 ring-1 ring-amber-200">This is a design preview, so nothing was sent. On the live site, this request would go straight to Billy&#x27;s Auto Repair.</p>
-  </form>
-</section>
-
-<section id="visit" class="bg-slate-900 text-white">
-  <div class="mx-auto max-w-6xl px-4 py-16 grid md:grid-cols-3 gap-8">
-    <div class="flex gap-3"><span class="text-yellow-400"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><p class="font-semibold">Visit us</p><p class="text-white/70">5000 Old Jacksboro Hwy, Wichita Falls, TX</p></div></div>
-    <div class="flex gap-3"><span class="text-yellow-400"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><p class="font-semibold">Call</p><a href="tel:+19407331559" class="text-white/70 hover:text-white">(940) 733-1559</a></div></div>
-    <div class="flex gap-3"><span class="text-yellow-400"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><p class="font-semibold">Hours</p><p class="text-white/70">Your current opening hours go here.</p></div></div>
-  </div>
+  <iframe title="Map of 5000 Old Jacksboro Hwy, Wichita Falls, TX" src="https://maps.google.com/maps?q=Billy%27s%20Auto%20Repair%2C%205000%20Old%20Jacksboro%20Hwy%2C%20Wichita%20Falls%2C%20TX&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;min-height:360px;border:0;border-radius:24px;background:var(--line)"></iframe>
 </section>
 </main>
 
-<section id="codebrisk" class="bg-white">
-  <div class="mx-auto max-w-4xl px-4 py-16 text-center">
-    <p class="text-sm font-semibold uppercase tracking-wider text-slate-500">About this design</p>
-    <h2 class="mt-2 text-2xl md:text-3xl font-bold text-slate-900">Want this website for Billy&#x27;s Auto Repair?</h2>
-    <p class="mt-4 text-slate-600">Codebrisk designed this concept to show what your business could look like online. We can make it yours with your own photos, hours and services, and add features like online appointment requests, text updates on repair status and review highlights.</p>
-    <div class="mt-8 flex flex-wrap justify-center gap-3">
-      <span class="rounded-full bg-slate-100 px-5 py-2.5 font-semibold text-slate-800">[Rizwan's phone number]</span>
-      <span class="rounded-full bg-slate-100 px-5 py-2.5 font-semibold text-slate-800">[Rizwan's email address]</span>
-      <a href="https://codebrisk.com" class="rounded-full bg-slate-900 px-5 py-2.5 font-semibold text-white hover:opacity-90">codebrisk.com</a>
+<section id="codebrisk" style="background:#0f1115;color:#fff">
+  <div class="wrap" style="padding-block:clamp(56px,7vw,96px)">
+    <div style="background:var(--grad);border-radius:32px;padding:clamp(28px,5vw,64px);color:#fff">
+      <h2 class="font-extrabold" style="font-size:clamp(30px,4vw,48px);line-height:1.05;margin:0;max-width:16em">Want this website for Billy&#x27;s Auto Repair?</h2>
+      <p style="margin-top:16px;max-width:40em;opacity:.95;font-size:18px">Codebrisk designed this concept to show what your business could look like online. We can make it yours with your own photos, hours and services, and add online appointment requests, text updates while the car is in the shop, and your best reviews on the homepage.</p>
+      <div class="flex flex-wrap gap-3" style="margin-top:28px">
+        <span class="btn" style="background:#fff;color:#111"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Rizwan's phone number goes here</span>
+        <span class="btn" style="background:#fff;color:#111"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Rizwan's email goes here</span>
+        <a class="btn btn-ghost" href="https://codebrisk.com">codebrisk.com <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
     </div>
   </div>
+  <p class="wrap" style="padding-bottom:28px;margin:0;text-align:center;font-size:13px;opacity:.6">Design concept by Codebrisk. Billy&#x27;s Auto Repair has not approved or endorsed this page.</p>
 </section>
 
-<footer class="border-t border-slate-200 bg-slate-50">
-  <div class="mx-auto max-w-6xl px-4 py-6 text-center text-sm text-slate-500">
-    Design concept by Codebrisk. Billy&#x27;s Auto Repair has not approved or endorsed this page.
-  </div>
-</footer>
+<div class="mbar"><a href="tel:+19407331559" class="btn btn-ghost" style="flex:1;justify-content:center;color:#fff"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call</a><a href="#book" class="btn btn-main" style="flex:1;justify-content:center">Book now</a></div>
+
+<script>
+{
+  const days = document.getElementById('days');
+  const d = new Date();
+  let out = '';
+  for (let i = 1; i <= 6; i++) {
+    const x = new Date(d.getFullYear(), d.getMonth(), d.getDate() + i);
+    const lab = x.toLocaleDateString('en-US', {weekday: 'short'}) + ' ' + x.getDate();
+    out += '<label class="chip"><input class="sr-only" type="radio" name="day" id="day-' + i + '"' + (i === 1 ? ' checked' : '') + '><span>' + lab + '</span></label>';
+  }
+  days.innerHTML = out;
+  const f = document.getElementById('bf');
+  f.addEventListener('submit', ev => { ev.preventDefault(); document.getElementById('bf-fields').hidden = true; document.getElementById('bf-done').hidden = false; });
+  
+}
+</script>
 </body>
 </html>
