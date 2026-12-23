@@ -33,5 +33,4 @@ ivory/navy 12.3, gold on navy 5.7, text-safe gold on ivory 5.4.
 Photo pages are at pexels.com/photo/<id>/.
 
 ## Open items
-- Rizwan's phone and email for the closing section.
 - Reference sites for a second pass, if wanted.

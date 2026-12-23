@@ -15,4 +15,4 @@ plus `noindex` and a `robots.txt` that blocks crawlers.
 - Nothing is sent to any business until Rizwan gives the go-ahead.
 - Only real facts about each business: name, address, phone, Google rating and review count (dated).
   Service descriptions are sample copy, flagged on the page.
-- Contact placeholders for Rizwan's phone and email stay until he supplies them.
+- The closing section shows Rizwan's phone and email, which he supplied on Dec 23, 2026. Designs approved the same day.
