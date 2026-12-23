@@ -75,6 +75,7 @@ h1,h2,h3{font-weight:700;letter-spacing:-.02em;margin:0}
 .proofline{display:inline-flex;align-items:center;gap:.6rem;margin-top:2.2rem;font-size:1rem;font-weight:600;color:rgba(255,255,255,.92)}
 .proofline .stars{color:var(--accent-dark);display:inline-flex;gap:2px}
 .hero-foot{position:absolute;left:0;right:0;bottom:0;z-index:2}
+@media (max-width:600px){.hero-foot .wrap span:first-child{display:none}.hero-foot .wrap{justify-content:flex-end}}
 .hero-foot .wrap{display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.28);padding-block:1rem;font-size:.8125rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.9)}
 
 /* masked lines */
