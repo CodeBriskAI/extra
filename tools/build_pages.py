@@ -24,7 +24,7 @@ def ic(n, s=20): return f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill
 CSS = r"""
 :root{%TOKENS%;--maxw:1180px;--r:22px}
 *{box-sizing:border-box;min-width:0}
-html{font-size:100%;scroll-padding-top:110px}
+html{font-size:100%;scroll-padding-top:110px;overflow-x:clip}
 body{margin:0;background:var(--light);color:var(--dark);font:500 1.125rem/1.6 'Montserrat',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img,video{display:block;max-width:100%}
 a{color:inherit}
